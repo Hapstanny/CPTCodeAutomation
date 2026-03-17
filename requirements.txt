@@ -1,0 +1,27 @@
+# Microsoft Agent Framework SDK
+agent-framework[azure]>=0.1.0
+
+# Optional: DevUI (may have compatibility issues)
+# agent-framework-devui>=0.1.0
+
+# Azure AI Integration
+azure-identity>=1.15.0
+azure-ai-inference>=1.0.0b1
+openai>=1.12.0
+
+# Web UI Dependencies
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# GUI Dependencies (for custom Streamlit app)
+streamlit>=1.32.0
+streamlit-agraph>=0.0.45
+plotly>=5.18.0
+
+# Data Processing
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+
+# Utilities
+rich>=13.7.0
+tenacity>=8.2.0
